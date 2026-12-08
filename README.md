@@ -52,7 +52,6 @@ I work where infrastructure delivery, contract architecture, dispute avoidance a
 [![Medium](https://img.shields.io/badge/Medium-@umergm8218-000000?style=flat-square&logo=medium)](https://medium.com/@umergm8218)
 [![Blog](https://img.shields.io/badge/Blog-Blogspot-ff5722?style=flat-square&logo=blogger&logoColor=white)](https://umerghazanfarmalik.blogspot.com/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--5414--5625-a6ce39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0000-5414-5625)
-[![Flickr](https://img.shields.io/badge/Flickr-Photography-ff0084?style=flat-square&logo=flickr&logoColor=white)](https://www.flickr.com/people/a_perfect_heart/)
 [![Amanah21](https://img.shields.io/badge/Amanah21-Advisory-2e7d32?style=flat-square)](https://www.amanah21.com/)
 
 Open to advisory roles, expert and dispute board appointments, and peer discussions. Email: [ugm@amanah21.com](mailto:ugm@amanah21.com)
